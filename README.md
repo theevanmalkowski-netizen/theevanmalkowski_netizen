@@ -1,4 +1,3 @@
-# theevanmalkowski_netizen
 # Hi, I'm Evan
 
 I'm a high school student learning Python and computer science.
